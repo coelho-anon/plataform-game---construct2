@@ -2,29 +2,20 @@
 
 A 2D platform adventure game developed with **Construct 2**, where the player must overcome obstacles, progress through the levels and reach the trophy at the end.
 
-## Play the Game
+## 🎮 Play Online
 
-**[▶ Play the game online](https://plataform-game-2d.netlify.app/)**
+# **[▶️ PLAY THE GAME ONLINE](https://plataform-game-2d.netlify.app/)**
 
-The game is available directly in the browser, with no installation required.
+> Click the link above to open and play the game directly in your browser.
 
 ## Screenshots
 
-### Main Menu
-
-![Main Menu](screenshots/home.png)
-
-### Level 1
-
-![Level 1](screenshots/lvl%201.png)
-
-### Level 2
-
-![Level 2](screenshots/lvl%202.png)
-
-### Level 3
-
-![Level 3](screenshots/lvl%203.png)
+<p align="center">
+  <img src="screenshots/home.png" alt="Main Menu" width="23%">
+  <img src="screenshots/lvl%201.png" alt="Level 1" width="23%">
+  <img src="screenshots/lvl%202.png" alt="Level 2" width="23%">
+  <img src="screenshots/lvl%203.png" alt="Level 3" width="23%">
+</p>
 
 ## About the Project
 
