@@ -1,6 +1,6 @@
 # 2D Platform Game
 
-A 2D platform adventure game developed with **Construct 2**, where the player must overcome obstacles, progress through the levels and reach the trophy at the end.
+A 2D platform adventure game developed with **Construct 2** as a **study project**, created to practice game development concepts, logic, level design and web deployment.
 
 ## 🎮 Play Online
 
@@ -19,7 +19,7 @@ A 2D platform adventure game developed with **Construct 2**, where the player mu
 
 ## About the Project
 
-This project was created as a **2D platform game using Construct 2** and exported for the web.
+This project was created as a **study project** using **Construct 2**, with the goal of practicing the fundamentals of 2D game development and putting programming and game design concepts into practice.
 
 The gameplay is centered around navigating platforming sections, avoiding obstacles and reaching the end of each level.
 
